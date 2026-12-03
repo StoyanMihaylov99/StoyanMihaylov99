@@ -23,12 +23,3 @@ hobbies:
   - Hiking 🧗‍♂
   - Investing 🗠
 ```
-
-## Yeah I can work with that
-
-[![My Skills](https://skillicons.dev/icons?i=java,spring,maven,mysql,postgres,typescript,angular,postman,docker,kubernetes,aws,jenkins,grafana)](https://skillicons.dev)
-
-## 📫 Also you can check
-
-- [LinkedIn](https://www.linkedin.com/in/stoyan-mihaylov/)
-
